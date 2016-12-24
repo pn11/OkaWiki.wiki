@@ -1,5 +1,7 @@
 # ROOT Tips
 
+いずれ ROOT の使い方について学んだことはまとめておきたいのだけど、GitHub の Wiki はやっぱ使いにくいかな。。
+
 ## Style
 
 ### Stats box
